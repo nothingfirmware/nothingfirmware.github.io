@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T08:18:41.121Z",
+  "generated": "2026-12-12T11:01:23.983Z",
   "devices": [
     {
       "name": "Nothing Phone (2)",
@@ -51,6 +51,11 @@
       "name": "Nothing Phone (3)",
       "codename": "Metroid",
       "versions": [
+        {
+          "version": "Nothing OS C5.0-261127-1550",
+          "date": "2026-12-09",
+          "light": "images/Nothing_Phone_3/Nothing_OS_C5.0-261127-1550_light.png"
+        },
         {
           "version": "Nothing OS C5.0-260924-2115",
           "date": "2026-10-12",
@@ -164,6 +169,11 @@
       "codename": "PacmanPro",
       "versions": [
         {
+          "version": "Nothing OS C5.0-261203-1421",
+          "date": "2026-12-08",
+          "light": "images/Nothing_Phone_2a_Plus/Nothing_OS_C5.0-261203-1421_light.png"
+        },
+        {
           "version": "Nothing OS C5.0-261112-1938",
           "date": "2026-11-19",
           "light": "images/Nothing_Phone_2a_Plus/Nothing_OS_C5.0-261112-1938_light.png"
@@ -219,6 +229,11 @@
       "name": "Nothing Phone (2a)",
       "codename": "Pacman",
       "versions": [
+        {
+          "version": "Nothing OS C5.0-261203-1127",
+          "date": "2026-12-08",
+          "light": "images/Nothing_Phone_2a/Nothing_OS_C5.0-261203-1127_light.png"
+        },
         {
           "version": "Nothing OS C5.0-261112-1938",
           "date": "2026-11-19",
