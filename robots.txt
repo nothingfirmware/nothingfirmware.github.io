@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nothingfirmware.github.io/blog/sitemap.xml

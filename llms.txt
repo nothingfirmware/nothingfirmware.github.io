@@ -1,0 +1,66 @@
+# Nothing Firmware
+
+> Unofficial tracker for Nothing OS and CMF firmware updates: latest version, changelog, release date and update steps for phones, earbuds, headphones and watches.
+
+Nothing Firmware is an independent community database built by Rohit Kumar. It is not affiliated with or sponsored by Nothing Technology Limited or CMF by Nothing.
+
+Each page covers one device. Updates roll out in stages, so a listed version may not be on every device yet.
+
+## Latest phone firmware
+- [CMF Phone 1](https://nothingfirmware.github.io/blog/cmf-phone-1/nothing-os-b4.1-261028-1606/): Nothing OS B4.1-261028-1606, listed 23 November 2026, 4:13 PM IST
+- [CMF Phone 2 Pro](https://nothingfirmware.github.io/blog/cmf-phone-2-pro/nothing-os-b4.1-261028-1604/): Nothing OS B4.1-261028-1604, listed 23 November 2026, 4:13 PM IST
+- [Nothing Phone (1)](https://nothingfirmware.github.io/blog/nothing-phone-1/nothing-os-v3.2-260618-1045/): Nothing OS V3.2-260618-1045, listed 18 June 2026, 4:15 PM IST
+- [Nothing Phone (2)](https://nothingfirmware.github.io/blog/nothing-phone-2/nothing-os-b4.1-261214-1237/): Nothing OS B4.1-261214-1237, listed 22 December 2026, 3:40 PM IST
+- [Nothing Phone (2a)](https://nothingfirmware.github.io/blog/nothing-phone-2a/nothing-os-c5.0-261203-1127/): Nothing OS C5.0-261203-1127, listed 8 December 2026, 3:41 PM IST
+- [Nothing Phone (2a) Plus](https://nothingfirmware.github.io/blog/nothing-phone-2a-plus/nothing-os-c5.0-261203-1421/): Nothing OS C5.0-261203-1421, listed 8 December 2026, 3:33 PM IST
+- [Nothing Phone (3)](https://nothingfirmware.github.io/blog/nothing-phone-3/nothing-os-c5.0-261127-1550/): Nothing OS C5.0-261127-1550, listed 9 December 2026, 3:53 PM IST
+- [Nothing Phone (3a) Lite](https://nothingfirmware.github.io/blog/nothing-phone-3a-lite/nothing-os-c5.0-261215-1801/): Nothing OS C5.0-261215-1801, listed 23 December 2026, 3:39 PM IST
+- [Nothing Phone (3a) Series](https://nothingfirmware.github.io/blog/nothing-phone-3a-series/nothing-os-c5.0-261224-1052/): Nothing OS C5.0-261224-1052, listed 28 December 2026, 3:39 PM IST
+- [Nothing Phone (4a)](https://nothingfirmware.github.io/blog/nothing-phone-4a/nothing-os-c5.0-261224-1052/): Nothing OS C5.0-261224-1052, listed 28 December 2026, 3:39 PM IST
+- [Nothing Phone (4a) Pro](https://nothingfirmware.github.io/blog/nothing-phone-4a-pro/nothing-os-c5.0-261207-1917/): Nothing OS C5.0-261207-1917, listed 15 December 2026, 4:06 PM IST
+- [Nothing Phone (4b)](https://nothingfirmware.github.io/blog/nothing-phone-4b/nothing-os-b4.1-261111-1740/): Nothing OS B4.1-261111-1740, listed 18 November 2026, 3:53 PM IST
+
+## Latest earbuds, headphones and watch firmware
+- [CMF Buds 2](https://nothingfirmware.github.io/blog/cmf-buds-2/): Version 1.0.1.52, listed 25 February 2026
+- [CMF Buds 2 Plus](https://nothingfirmware.github.io/blog/cmf-buds-2-plus/): Version 1.0.1.54, listed 25 February 2026
+- [CMF Buds 2a](https://nothingfirmware.github.io/blog/cmf-buds-2a/): Version 1.0.1.60, listed 9 February 2026
+- [CMF Buds Neo](https://nothingfirmware.github.io/blog/cmf-buds-neo/): Version 1.0.1.69, listed 30 November 2026
+- [CMF Buds Pro 2](https://nothingfirmware.github.io/blog/cmf-buds-pro-2/): Version 0.0.8.8, listed 25 February 2026
+- [CMF Headphone Pro](https://nothingfirmware.github.io/blog/cmf-headphone-pro/): Version 1.0.1.49, listed 11 August 2026
+- [CMF Watch 3 Pro](https://nothingfirmware.github.io/blog/cmf-watch-3-pro/): Version 1.0.1.77, listed 20 May 2026
+- [CMF Watch Pro 2](https://nothingfirmware.github.io/blog/cmf-watch-pro-2/): Version 1.0.0.73, listed 24 September 2025
+- [Nothing Ear](https://nothingfirmware.github.io/blog/nothing-ear/): Version 1.0.1.56, listed 28 February 2026
+- [Nothing Ear (3)](https://nothingfirmware.github.io/blog/nothing-ear-3/): Version 1.0.1.69, listed 11 June 2026
+- [Nothing Ear (3a)](https://nothingfirmware.github.io/blog/nothing-ear-3a/): Version 1.0.1.81, listed 23 November 2026
+- [Nothing Ear (a)](https://nothingfirmware.github.io/blog/nothing-ear-a/): Version 1.0.1.51, listed 25 February 2026
+- [Nothing Ear (note)](https://nothingfirmware.github.io/blog/nothing-ear-note/): Version 1.0.2.85, listed 24 December 2026
+- [Nothing Ear (open)](https://nothingfirmware.github.io/blog/nothing-ear-open/): Version 1.0.1.28, listed 26 January 2026
+- [Nothing Headphone (1)](https://nothingfirmware.github.io/blog/nothing-headphone-1/): Version 1.0.1.81, listed 11 February 2026
+- [Nothing Headphone (a)](https://nothingfirmware.github.io/blog/nothing-headphone-a/): Version 1.0.1.52, listed 28 October 2026
+
+## What the pages have
+- Version number, release date and changelog
+- Key features of the device, where available
+- How to update from Settings or the companion app (Nothing X or CMF Watch)
+- For phones, the OTA ZIP method with Beta Hub
+
+## Pages
+- [Home](https://nothingfirmware.github.io/): latest firmware for every phone
+- [Sitemap](https://nothingfirmware.github.io/blog/sitemap.xml): all changelog pages, including older versions
+- [About](https://nothingfirmware.github.io/blog/about/)
+- [Contact](https://nothingfirmware.github.io/blog/contact/)
+- [Privacy](https://nothingfirmware.github.io/blog/privacy/)
+- [Terms](https://nothingfirmware.github.io/blog/terms/)
+- [Disclaimer](https://nothingfirmware.github.io/blog/disclaimer/)
+
+## Official links
+- [Nothing Space](https://nothingtools.github.io/)
+- [Telegram](https://t.me/nothingfirmware)
+- [YouTube](https://youtube.com/@nothingfirmware)
+- [Threads](https://www.threads.net/@nothingfirmware)
+- [Instagram](https://instagram.com/nothingfirmware)
+- [Facebook](https://facebook.com/nothingosfirmware)
+- [Bluesky](https://bsky.app/profile/nothingfirmware.bsky.social)
+- [Mastodon](https://mastodon.social/@nothingfirmware)
+- [LinkedIn](https://www.linkedin.com/in/nothingfirmware)
+- [Linktree](https://linktr.ee/nothingfirmware)
